@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The Student Podcast | For Students, By Students</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #0f172a;
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #1e293b;
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            color: #22c55e;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #22c55e;
+        }
+
+        .hero {
+            padding: 100px 10%;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            max-width: 600px;
+            margin: auto;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background: #22c55e;
+            color: black;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .section {
+            padding: 60px 10%;
+        }
+
+        .section h3 {
+            margin-bottom: 20px;
+            color: #22c55e;
+        }
+
+        .episodes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        footer {
+            background: #1e293b;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media(max-width: 768px) {
+            .hero h2 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>The Student Podcast</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#episodes">Episodes</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>For Students, By Students</h2>
+    <p>
+        South Africa’s leading student podcast empowering young leaders through real conversations, career insights, and inspiring stories.
+    </p>
+    <a href="#" class="btn">Subscribe Now</a>
+</section>
+
+<section class="section" id="about">
+    <h3>About Us</h3>
+    <p>
+        The Student Podcast is more than a show — it's a movement. We connect, inspire, and empower students across South Africa by sharing real stories about academics, entrepreneurship, leadership, and student life.
+    </p>
+</section>
+
+<section class="section" id="episodes">
+    <h3>Latest Episodes</h3>
+    <div class="episodes">
+        <div class="card">
+            <h4>From Student to CEO</h4>
+            <p>How young leaders are building businesses while studying.</p>
+        </div>
+        <div class="card">
+            <h4>Mental Health & Exams</h4>
+            <p>How to stay focused and balanced during exam season.</p>
+        </div>
+        <div class="card">
+            <h4>Networking Secrets</h4>
+            <p>How to build powerful connections before graduation.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <h3>Contact</h3>
+    <p>Email: thestudentpodcast@email.com</p>
+    <p>Follow us on social media for updates and new episodes.</p>
+</section>
+
+<footer>
+    <p>© 2026 The Student Podcast | Built for Students</p>
+</footer>
+
+</body>
+</html>
